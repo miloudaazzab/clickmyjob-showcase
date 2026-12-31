@@ -21,12 +21,16 @@ People looking for a job or an Ausbildung in Germany often contact many companie
 ## How it works
 
 ```mermaid
-flowchart LR
-  A[Company list<br/>Sheets, CSV, Excel] --> B[AI writes<br/>one email per company]
-  B --> C[User reviews]
-  C --> D[Schedule and<br/>daily limit]
-  D --> E[Sent from<br/>user's Gmail]
-  E --> F[Replies tracked]
+flowchart TB
+  subgraph P[Prepare]
+    direction LR
+    A[Company list] --> B[AI writes one<br/>email per company] --> C[User reviews]
+  end
+  subgraph S[Send]
+    direction LR
+    D[Schedule and<br/>daily limit] --> E[Sent from<br/>user's Gmail] --> F[Replies tracked]
+  end
+  P --> S
 ```
 
 ## Main features
