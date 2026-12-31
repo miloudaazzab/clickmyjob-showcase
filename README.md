@@ -53,7 +53,7 @@ flowchart TB
 
 ## Running it day to day
 
-About 200 people joined within 72 hours while the platform was running on a small server. To keep it stable, n8n workflows watch for problems, notify me, and fix some recoverable errors automatically.
+More than 350 people have signed up since the launch in December 2026. To keep the platform stable, n8n workflows watch for problems, notify me, and fix some recoverable errors automatically.
 
 ## Built with
 
@@ -67,4 +67,4 @@ Founder. I define the product, user flow, data model, automation and pricing, an
 
 ClickMyJob is a commercial product, so the source code is private. This repository is a case study only.
 
-[Back to my profile](https://github.com/miloudaas7-beep) · [LinkedIn](https://www.linkedin.com/in/miloudaazzab)
+**Need something similar for your business?** Write to [hello@brandscapestudio.com](mailto:hello@brandscapestudio.com?subject=Project%20request) or see [my other work](https://github.com/miloudaazzab).
