@@ -46,6 +46,10 @@ flowchart LR
 - **Fair credits.** Points are used only for emails actually sent.
 - **An honest promise.** The product delivers applications; it does not promise a job.
 
+## Running it day to day
+
+About 200 people joined within 72 hours while the platform was running on a small server. To keep it stable, n8n workflows watch for problems, notify me, and fix some recoverable errors automatically.
+
 ## Built with
 
 Next.js · React · Supabase (PostgreSQL) · n8n · Google OAuth · Gmail, Sheets and Drive integrations · LLM text generation
