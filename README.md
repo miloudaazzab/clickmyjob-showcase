@@ -1,0 +1,61 @@
+# ClickMyJob
+
+**A job application platform that writes a separate email for each company and sends it from the applicant's own Gmail.**
+
+[Open the live site](https://clickmyjob.com/en)
+
+![ClickMyJob home page](screenshots/home.jpg)
+
+## The problem
+
+People looking for a job or an Ausbildung in Germany often contact many companies. Writing, sending and tracking each application by hand takes hours, and copying the same text to everyone gives weak results.
+
+## The solution
+
+1. The user picks a sector and, if they want, a city.
+2. AI writes a personal email in German for each company, with the CV attached.
+3. The emails go out from the user's Gmail on the schedule they choose, and replies arrive in their inbox.
+
+![ClickMyJob features](screenshots/features.jpg)
+
+## How it works
+
+```mermaid
+flowchart LR
+  A[Company list<br/>Sheets, CSV, Excel] --> B[AI writes<br/>one email per company]
+  B --> C[User reviews]
+  C --> D[Schedule and<br/>daily limit]
+  D --> E[Sent from<br/>user's Gmail]
+  E --> F[Replies tracked]
+```
+
+## Main features
+
+- Company lists from Google Sheets, Google Drive, CSV or Excel
+- A different email for each company
+- Schedule with days, hours, time zone and interval
+- No repeated sending to the same company from the same user
+- Reply tracking and clear alerts when a connection needs attention
+- Credit system and admin dashboard
+- Arabic, English, German and French interface
+
+## Decisions that mattered
+
+- **Safe account linking.** Users connect through Google's official page. The app never asks for a Gmail password.
+- **The user controls the pace.** Daily limits and intervals are set by the user.
+- **Fair credits.** Points are used only for emails actually sent.
+- **An honest promise.** The product delivers applications; it does not promise a job.
+
+## Built with
+
+Next.js · React · Supabase (PostgreSQL) · n8n · Google OAuth · Gmail, Sheets and Drive integrations · LLM text generation
+
+## My role
+
+Founder. I define the product, user flow, data model, automation and pricing, and I test and run the platform. Development is done with AI coding tools under my direction.
+
+## Source code
+
+ClickMyJob is a commercial product, so the source code is private. This repository is a case study only.
+
+[Back to my profile](https://github.com/miloudaas7-beep) · [LinkedIn](https://www.linkedin.com/in/miloudaazzab)
